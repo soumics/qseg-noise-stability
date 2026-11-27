@@ -3,9 +3,8 @@ import json
 import numpy as np
 
 rng = np.random.default_rng(0)
-RUNS = {"slic": "runs/2026-11-27_seg09test", "b16": "runs/2026-11-27_seg06blk16", "b32": "runs/2026-11-27_seg06blk32",
-        "b16b": "runs/2026-11-27_seg06blk16b"}
-best = json.load(open("runs/2026-11-27_seg09best/best.json"))
+RUNS = {"slic": "runs/test", "b16": "runs/blk16", "b32": "runs/blk32", "b16b": "runs/blk16b"}  # as in reproduce_all.sh
+best = json.load(open("runs/best/best.json"))
 cache = {k: json.load(open(v + "/rows.json")) for k, v in RUNS.items()}
 
 

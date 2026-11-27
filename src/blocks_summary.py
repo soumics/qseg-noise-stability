@@ -1,5 +1,5 @@
 """Summary of the certified-pipeline benchmark (block partitions, certificate of Corollary 2 for the ground-state mask).
-Usage: python blocks_summary.py <run_dir> [<run_dir> ...]  (seg06blk16 / seg06blk32)."""
+Usage: python blocks_summary.py <run_dir> [<run_dir> ...]."""
 import json
 import os
 import sys
